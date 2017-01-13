@@ -1,3 +1,5 @@
+For details, see: https://codex.wordpress.org/Upgrading_WordPress_-_Extended_Instructions
+
 # Download and unpack latest release
 ```
 curl https://wordpress.org/latest.tar.gz >wp.tar.gz
@@ -29,3 +31,6 @@ cp -R /home/webmaster/wordpress/wp-content/* wp-content
 ```
 cp -R /home/webmaster/wordpress/*.php .
 ```
+
+## Run Upgrade Script
+Go to https://pocoproject.org/blog/wp-admin/upgrade.php
